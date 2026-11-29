@@ -1,0 +1,65 @@
+{
+  "cli_version": "0.13.5",
+  "checkpoint_id": "01M8JYMYP8DYKAZ8VD1G7R7B5H",
+  "session_id": "01a225d5-b6c8-7f13-a456-37f054ef0f51",
+  "strategy": "manual-commit",
+  "created_at": "2026-11-29T06:07:35.499442Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "save_step_count": 1,
+  "files_touched": [
+    ".gitignore",
+    "CMakeLists.txt",
+    "artifacts/Implementation/coverage_report.md",
+    "artifacts/Implementation/module_traceability.md",
+    "artifacts/Implementation/test_report.md",
+    "include/rvc.h",
+    "include/rvc_ports.h",
+    "src/actuators.c",
+    "src/controller.c",
+    "src/host.c",
+    "src/host.h",
+    "src/main.c",
+    "src/sensors.c",
+    "src/tick.c",
+    "tests/coverage.py",
+    "tests/host_stream_tests.cpp",
+    "tests/host_tests.py",
+    "tests/rvc_tests.cpp"
+  ],
+  "agent": "Codex",
+  "model": "gpt-6.2-astra",
+  "turn_id": "4ad80b645562",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 58860,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 3570432,
+    "output_tokens": 28566,
+    "api_call_count": 58
+  },
+  "session_token_usage": {
+    "input_tokens": 58860,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 3570432,
+    "output_tokens": 28566,
+    "api_call_count": 58
+  },
+  "redaction": {
+    "replacements": 0,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 0,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  },
+  "session_metrics": {
+    "turn_count": 1
+  }
+}
